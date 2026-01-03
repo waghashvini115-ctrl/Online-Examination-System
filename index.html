@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Online Examination</h1>
+
+    <form id="examForm" onsubmit="checkResult(); return false;">
+
+        <p>1. What is the capital of France?</p>
+        <input type="radio" name="q1" value="Paris" required> Paris<br>
+        <input type="radio" name="q1" value="Berlin"> Berlin<br>
+        <input type="radio" name="q1" value="Rome"> Rome<br>
+
+        <p>2. Which language is used for web pages?</p>
+        <input type="radio" name="q2" value="HTML" required> HTML<br>
+        <input type="radio" name="q2" value="C"> C<br>
+        <input type="radio" name="q2" value="Python"> Python<br>
+
+        <p>3. JavaScript is a _____ language.</p>
+        <input type="radio" name="q3" value="Programming" required> Programming<br>
+        <input type="radio" name="q3" value="Markup"> Markup<br>
+        <input type="radio" name="q3" value="Styling"> Styling<br>
+
+        <p>4. Which tag is used to include JavaScript?</p>
+        <input type="radio" name="q4" value="script" required> &lt;script&gt;<br>
+        <input type="radio" name="q4" value="style"> &lt;style&gt;<br>
+        <input type="radio" name="q4" value="js"> &lt;js&gt;<br>
+
+        <p>5. CSS is used for?</p>
+        <input type="radio" name="q5" value="Styling" required> Styling<br>
+        <input type="radio" name="q5" value="Logic"> Logic<br>
+        <input type="radio" name="q5" value="Database"> Database<br>
+
+        <p>6. Which HTML tag creates a hyperlink?</p>
+        <input type="radio" name="q6" value="a" required> &lt;a&gt;<br>
+        <input type="radio" name="q6" value="link"> &lt;link&gt;<br>
+        <input type="radio" name="q6" value="href"> &lt;href&gt;<br>
+
+        <p>7. Which symbol is used for comments in JavaScript?</p>
+        <input type="radio" name="q7" value="//" required> //<br>
+        <input type="radio" name="q7" value="<!-- -->"> &lt;!-- --&gt;<br>
+        <input type="radio" name="q7" value="#"> #<br>
+
+        <p>8. Which HTML attribute is used for images?</p>
+        <input type="radio" name="q8" value="src" required> src<br>
+        <input type="radio" name="q8" value="href"> href<br>
+        <input type="radio" name="q8" value="alt"> alt<br>
+
+        <p>9. Which CSS property changes text color?</p>
+        <input type="radio" name="q9" value="color" required> color<br>
+        <input type="radio" name="q9" value="background"> background<br>
+        <input type="radio" name="q9" value="font"> font<br>
+
+        <p>10. Which company developed JavaScript?</p>
+        <input type="radio" name="q10" value="Netscape" required> Netscape<br>
+        <input type="radio" name="q10" value="Google"> Google<br>
+        <input type="radio" name="q10" value="Microsoft"> Microsoft<br>
+
+        <br>
+        <button type="submit">Submit Exam</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
